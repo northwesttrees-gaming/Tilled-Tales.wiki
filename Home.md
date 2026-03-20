@@ -7,4 +7,4 @@ Here you will find information about the mod.
 - [Crops]()
 - [Food]()
 - [Items]()
-- [Mechanics]()
+- [Mechanics](https://github.com/northwesttrees-gaming/Tilled-Tales/wiki/Category:-Mechanics)
