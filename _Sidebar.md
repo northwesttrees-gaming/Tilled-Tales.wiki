@@ -1,6 +1,6 @@
 # Wiki
 - [Wiki Home](https://github.com/northwesttrees-gaming/Tilled-Tales/wiki)
-## Categories
+### Categories
 - [Blocks]()
 - [Crops]()
 - [Food]()
